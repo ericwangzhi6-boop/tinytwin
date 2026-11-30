@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pair with me on Tiny Twin 💛</title>
+<meta property="og:title" content="Pair with me on Tiny Twin 💛">
+<meta property="og:description" content="Put our pixel twins on each other's home screens. Tap a heart whenever you miss me.">
+<style>
+body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:linear-gradient(#22194b,#4a307b);color:#fff;font-family:-apple-system,BlinkMacSystemFont,"Inter","Segoe UI",sans-serif;text-align:center}
+main{max-width:420px;padding:40px 24px}
+img{width:120px;height:120px;border-radius:28px;image-rendering:pixelated}
+h1{font-size:26px;margin:18px 0 8px}p{line-height:1.6;color:#e6e0ff}
+.btn{display:block;margin:22px auto 12px;padding:16px 20px;border-radius:14px;background:#ff6fa8;color:#fff;font-weight:700;font-size:18px;text-decoration:none}
+.code{font-family:ui-monospace,Menlo,monospace;font-size:26px;letter-spacing:3px;background:rgba(255,255,255,.12);border-radius:12px;padding:10px 16px;display:inline-block;margin:6px 0}
+small{color:#bfb6e6}
+</style>
+</head>
+<body>
+<main>
+<img src="icon.png" alt="Tiny Twin" onerror="this.style.display='none'">
+<h1>Pair with me on Tiny Twin 💛</h1>
+<p>Our pixel twins live on each other's home screens. Tap the heart whenever you miss me.</p>
+<a class="btn" id="open" href="#">Open in Tiny Twin</a>
+<p>Or open the app, go to <b>Us</b>, and enter my code:</p>
+<div class="code" id="code">—</div>
+<p><small>Don't have the app yet? Get <b>Tiny Twin: Miss You Widget</b> on the App Store for iPhone, then come back and tap the button.</small></p>
+</main>
+<script>
+var c=(new URLSearchParams(location.search).get('c')||'').replace(/[^A-Za-z0-9]/g,'').toUpperCase().slice(0,16);
+document.getElementById('code').textContent=c||'—';
+document.getElementById('open').href='tinytwin://pair?c='+encodeURIComponent(c);
+</script>
+</body>
+</html>
